@@ -1,0 +1,322 @@
+[
+  {
+    "name": "CHRISTUS Trinity Clinic",
+    "address": "2010 Bill Owens Parkway, Longview, TX 75604",
+    "fields": {
+      "Tenant": "CHRISTUS Trinity Clinic",
+      "Full Address": "2010 Bill Owens Parkway, Longview, TX 75604",
+      "USF": 7137,
+      "RSF": 7137
+    }
+  },
+  {
+    "name": "Dolgencorp, LLC",
+    "address": "3600 Culver Road, Tuscaloosa, AL 35401",
+    "fields": {
+      "Tenant": "Dolgencorp, LLC",
+      "Full Address": "3600 Culver Road, Tuscaloosa, AL 35401",
+      "USF": 9026,
+      "RSF": 9026
+    }
+  },
+  {
+    "name": "Dollar Tree Stores, Inc.",
+    "address": "3411 Leopard Street, Corpus Christi, TX 78411",
+    "fields": {
+      "Tenant": "Dollar Tree Stores, Inc.",
+      "Full Address": "3411 Leopard Street, Corpus Christi, TX 78411",
+      "USF": 8647,
+      "RSF": 8647
+    }
+  },
+  {
+    "name": "AT&T, Starbucks, Sushi Freak",
+    "address": "2808 N. Telshor Blvd., Las Cruces, NM 88011",
+    "fields": {
+      "Tenant": "AT&T, Starbucks, Sushi Freak",
+      "Full Address": "2808 N. Telshor Blvd., Las Cruces, NM 88011",
+      "USF": 6836,
+      "RSF": 6836
+    }
+  },
+  {
+    "name": "Advance Stores Company, Incorporated",
+    "address": "6601 S. Cage Blvd., Pharr, TX 78577",
+    "fields": {
+      "Tenant": "Advance Stores Company, Incorporated",
+      "Full Address": "6601 S. Cage Blvd., Pharr, TX 78577",
+      "USF": 7000,
+      "RSF": 7000
+    }
+  },
+  {
+    "name": "Kum & Go, L.C. / Maverik, Inc.",
+    "address": "1000 E. Kenosha, Broken Arrow, OK 74012",
+    "fields": {
+      "Tenant": "Kum & Go, L.C. / Maverik, Inc.",
+      "Full Address": "1000 E. Kenosha, Broken Arrow, OK 74012",
+      "USF": 4286,
+      "RSF": 4286
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "8455 Phelan Blvd., Beaumont, TX 77706",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "8455 Phelan Blvd., Beaumont, TX 77706",
+      "USF": 9100,
+      "RSF": 9100
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "1300 W Ruben M Torres Blvd, Brownsville, TX 78520",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "1300 W Ruben M Torres Blvd, Brownsville, TX 78520",
+      "USF": 9100,
+      "RSF": 9100
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "729 W Ocean Blvd, Los Fresnos, TX 78566",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "729 W Ocean Blvd, Los Fresnos, TX 78566",
+      "USF": 9100,
+      "RSF": 9100
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "1700 E Griffin Pkwy, Mission, TX 78572",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "1700 E Griffin Pkwy, Mission, TX 78572",
+      "USF": 9100,
+      "RSF": 9100
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "102 Willow Springs Dr, San Marcos, TX 78666",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "102 Willow Springs Dr, San Marcos, TX 78666",
+      "USF": 9014,
+      "RSF": 9014
+    }
+  },
+  {
+    "name": "United Rentals Realty, LLC",
+    "address": "1207 S. Chouteau Avenue, Chouteau, OK 74337",
+    "fields": {
+      "Tenant": "United Rentals Realty, LLC",
+      "Full Address": "1207 S. Chouteau Avenue, Chouteau, OK 74337",
+      "USF": 5825,
+      "RSF": 5825
+    }
+  },
+  {
+    "name": "Cotton Patch Cafe, LLC",
+    "address": "406 E. Commerce St., Brownwood, TX 76801",
+    "fields": {
+      "Tenant": "Cotton Patch Cafe, LLC",
+      "Full Address": "406 E. Commerce St., Brownwood, TX 76801",
+      "USF": 4385,
+      "RSF": 4385
+    }
+  },
+  {
+    "name": "Best Choice Restaurants, LLC",
+    "address": "414 E. Commerce St., Brownwood, TX 76801",
+    "fields": {
+      "Tenant": "Best Choice Restaurants, LLC",
+      "Full Address": "414 E. Commerce St., Brownwood, TX 76801",
+      "USF": 3898,
+      "RSF": 3898
+    }
+  },
+  {
+    "name": "Academy",
+    "address": "19720 Northwest Fwy, Houston, TX 77065",
+    "fields": {
+      "Tenant": "Academy",
+      "Full Address": "19720 Northwest Fwy, Houston, TX 77065",
+      "USF": 70874,
+      "RSF": 70874
+    }
+  },
+  {
+    "name": "Family Dollar",
+    "address": "225 E Loop 255, Teague, TX 75860",
+    "fields": {
+      "Tenant": "Family Dollar",
+      "Full Address": "225 E Loop 255, Teague, TX 75860",
+      "USF": 8000,
+      "RSF": 8000
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "380 FM 2457, Livingston, TX 77351",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "380 FM 2457, Livingston, TX 77351",
+      "USF": 9026,
+      "RSF": 9026
+    }
+  },
+  {
+    "name": "Dolgencorp of Texas, Inc.",
+    "address": "2720 Southmore Ave., Pasadena, TX 77502",
+    "fields": {
+      "Tenant": "Dolgencorp of Texas, Inc.",
+      "Full Address": "2720 Southmore Ave., Pasadena, TX 77502",
+      "USF": 9014,
+      "RSF": 9014
+    }
+  },
+  {
+    "name": "Mattress Firm",
+    "address": "415 North Market Street, Chattanooga, TN 37405",
+    "fields": {
+      "Tenant": "Mattress Firm",
+      "Full Address": "415 North Market Street, Chattanooga, TN 37405",
+      "USF": 4000,
+      "RSF": 4000
+    }
+  },
+  {
+    "name": "United Rentals",
+    "address": "100 Weber Avenue & Hwy 44, Leesburg, FL 34748",
+    "fields": {
+      "Tenant": "United Rentals",
+      "Full Address": "100 Weber Avenue & Hwy 44, Leesburg, FL 34748",
+      "USF": 15000,
+      "RSF": 15000
+    }
+  },
+  {
+    "name": "Joe Hudson's",
+    "address": "3511 Old Jacksboro Hwy, Wichita Falls, TX 76302",
+    "fields": {
+      "Tenant": "Joe Hudson's",
+      "Full Address": "3511 Old Jacksboro Hwy, Wichita Falls, TX 76302",
+      "USF": 29651,
+      "RSF": 29651
+    }
+  },
+  {
+    "name": "Starbucks Corporation",
+    "address": "3255 Airport Boulevard, Mobile, AL 36606",
+    "fields": {
+      "Tenant": "Starbucks Corporation",
+      "Full Address": "3255 Airport Boulevard, Mobile, AL 36606",
+      "USF": 1816,
+      "RSF": 1816
+    }
+  },
+  {
+    "name": "Jason's Deli, School of Rock",
+    "address": "22424 Tomball Pkwy, Houston, TX 77070",
+    "fields": {
+      "Tenant": "Jason's Deli, School of Rock",
+      "Full Address": "22424 Tomball Pkwy, Houston, TX 77070",
+      "USF": 8223,
+      "RSF": 8223
+    }
+  },
+  {
+    "name": "Zales",
+    "address": "4402 West Owen K. Garriot Road, Enid, OK 73703",
+    "fields": {
+      "Tenant": "Zales",
+      "Full Address": "4402 West Owen K. Garriot Road, Enid, OK 73703",
+      "USF": 4400,
+      "RSF": 4400
+    }
+  },
+  {
+    "name": "The Learning Experience",
+    "address": "3301 24th Avenue NW, Norman, OK 73069",
+    "fields": {
+      "Tenant": "The Learning Experience",
+      "Full Address": "3301 24th Avenue NW, Norman, OK 73069",
+      "USF": 10000,
+      "RSF": 10000
+    }
+  },
+  {
+    "name": "Jared Jeweler's",
+    "address": "9310 The Landing Dr., Douglasville, GA 30135",
+    "fields": {
+      "Tenant": "Jared Jeweler's",
+      "Full Address": "9310 The Landing Dr., Douglasville, GA 30135",
+      "USF": 5760,
+      "RSF": 5760
+    }
+  },
+  {
+    "name": "Dollar General",
+    "address": "26250 AL - 181, Daphne, AL 36526",
+    "fields": {
+      "Tenant": "Dollar General",
+      "Full Address": "26250 AL - 181, Daphne, AL 36526",
+      "USF": 9026,
+      "RSF": 9020
+    }
+  },
+  {
+    "name": "O'Reilly Auto Parts",
+    "address": "6130 Atlanta Hwy, Alpharetta, GA 30004",
+    "fields": {
+      "Tenant": "O'Reilly Auto Parts",
+      "Full Address": "6130 Atlanta Hwy, Alpharetta, GA 30004",
+      "USF": 7225,
+      "RSF": 7225
+    }
+  },
+  {
+    "name": "BG Auto",
+    "address": "6130 Atlanta Hwy, Alpharetta, GA 30004",
+    "fields": {
+      "Tenant": "BG Auto",
+      "Full Address": "6130 Atlanta Hwy, Alpharetta, GA 30004",
+      "USF": 3000,
+      "RSF": 3000
+    }
+  },
+  {
+    "name": "Joe Hudson's",
+    "address": "2639 Nall Street, Port Neches, TX 77651",
+    "fields": {
+      "Tenant": "Joe Hudson's",
+      "Full Address": "2639 Nall Street, Port Neches, TX 77651",
+      "USF": 10800,
+      "RSF": 10800
+    }
+  },
+  {
+    "name": "Emerus",
+    "address": "6491 Woodlake Parkway, San Antonio, TX 78244",
+    "fields": {
+      "Tenant": "Emerus",
+      "Full Address": "6491 Woodlake Parkway, San Antonio, TX 78244",
+      "USF": 9900,
+      "RSF": 9900
+    }
+  },
+  {
+    "name": "Emerus",
+    "address": "6675 N Durango Drive, Las Vegas, NV 89149",
+    "fields": {
+      "Tenant": "Emerus",
+      "Full Address": "6675 N Durango Drive, Las Vegas, NV 89149",
+      "USF": 23978,
+      "RSF": 23978
+    }
+  }
+]
